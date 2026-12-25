@@ -15,7 +15,7 @@ export function CommitmentSection({ content }: CommitmentSectionProps) {
   return (
     <section
       aria-labelledby="commitment-heading"
-      className="scroll-mt-20 relative isolate overflow-hidden bg-brand-dark py-16 text-brand-white md:py-20"
+      className="section-space scroll-mt-20 relative isolate overflow-hidden bg-brand-dark text-brand-white"
       id="commitment"
     >
       <Container>

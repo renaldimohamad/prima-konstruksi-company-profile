@@ -23,7 +23,7 @@ export function HeroSection({
   return (
     <section
       aria-labelledby="hero-heading"
-      className="relative isolate flex min-h-[min(76svh,46rem)] overflow-hidden bg-brand-dark text-brand-white"
+      className="relative isolate flex min-h-[min(70svh,42rem)] overflow-hidden bg-brand-dark text-brand-white"
       id="home">
       {content.image ? (
         <Image

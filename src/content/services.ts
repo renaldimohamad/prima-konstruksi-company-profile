@@ -1,4 +1,4 @@
-import type { Service } from "@/types/content";
+﻿import type { Service } from "@/types/content";
 import { demoVisuals } from "@/content/visuals";
 
 export const services: Service[] = [
@@ -27,6 +27,7 @@ export const services: Service[] = [
   },
   {
     id: "infrastruktur-fasilitas",
+    visualVariant: "featured",
     title: "Infrastruktur & Fasilitas",
     description:
       "Mencakup pembangunan infrastruktur, fasilitas publik, fasilitas pendukung, serta bangunan pelabuhan perikanan.",
@@ -72,3 +73,4 @@ export const services: Service[] = [
     demoLabel: "Materi demo",
   },
 ];
+

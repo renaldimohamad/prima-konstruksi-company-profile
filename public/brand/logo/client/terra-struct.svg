@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 120" fill="none">
+  <g transform="translate(10 12)">
+    <rect x="4" y="4" width="88" height="88" rx="17" fill="#EEF2E8"/>
+    <path d="M25 70 48 27h14L40 70H25Z" fill="#315B48"/>
+    <path d="M48 70 69 34h13L62 70H48Z" fill="#86A66A"/>
+    <path d="M25 77h57" stroke="#315B48" stroke-width="5" stroke-linecap="round"/>
+    <path d="M32 22h49" stroke="#86A66A" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <text x="116" y="61" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="800" letter-spacing="1.5" fill="#294B3D">TERRA</text>
+  <text x="118" y="87" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="4.1" fill="#789267">STRUCT</text>
+</svg>

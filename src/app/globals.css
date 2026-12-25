@@ -14,18 +14,23 @@
   --color-border: rgb(24 24 36 / 14%);
   --color-button-background: var(--color-primary);
   --color-button-foreground: var(--color-dark);
-  --type-display-mobile: clamp(2rem, 10vw, 3rem);
-  --type-display-tablet: clamp(3rem, 6vw, 3.75rem);
-  --type-display-desktop: clamp(4rem, 4.25vw, 4rem);
-  --type-section-mobile: clamp(2rem, 4vw, 2.5rem);
-  --type-section-desktop: clamp(2.75rem, 4vw, 3.5rem);
-  --type-subheading-mobile: clamp(1.1875rem, 1.8vw, 1.375rem);
-  --type-subheading-desktop: clamp(1.375rem, 1.8vw, 1.625rem);
-  --type-body: clamp(0.9375rem, 1.125vw, 1.125rem);
-  --type-ui: clamp(0.8125rem, 0.9vw, 0.9375rem);
+  --type-display-mobile: clamp(2.25rem, 9vw, 3rem);
+  --type-display-tablet: clamp(3rem, 5.5vw, 3.5rem);
+  --type-display-desktop: clamp(3.5rem, 4vw, 3.75rem);
+  --type-section-mobile: clamp(1.875rem, 5.5vw, 2.25rem);
+  --type-section-desktop: clamp(2.25rem, 3vw, 2.625rem);
+  --type-subheading-mobile: clamp(1.125rem, 1.8vw, 1.25rem);
+  --type-subheading-desktop: clamp(1.25rem, 1.35vw, 1.375rem);
+  --type-body: clamp(0.9375rem, 1vw, 1rem);
+  --type-ui: clamp(0.75rem, 0.8vw, 0.875rem);
+  --space-section: clamp(3.25rem, 5vw, 4.5rem);
 }
 
 @layer utilities {
+  .section-space {
+    padding-block: var(--space-section);
+  }
+
   .type-display {
     font-family: var(--font-barlow-condensed), sans-serif;
     font-size: var(--type-display-mobile);
@@ -40,6 +45,7 @@
     font-weight: 700;
     letter-spacing: -0.01em;
     line-height: 1.05;
+    text-wrap: balance;
   }
 
   .type-subheading {
@@ -107,6 +113,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
 }
 
 body {

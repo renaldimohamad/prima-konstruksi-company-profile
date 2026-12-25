@@ -14,7 +14,7 @@ export function FacilitiesSection({ facilities }: FacilitiesSectionProps) {
   return (
     <section
       aria-labelledby="facilities-heading"
-      className="scroll-mt-20 border-y border-brand-dark/10 py-16 md:py-20"
+      className="section-space scroll-mt-20 border-y border-brand-dark/10"
       id="facilities"
     >
       <Container>

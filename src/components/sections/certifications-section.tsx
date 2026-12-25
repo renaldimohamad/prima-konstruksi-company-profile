@@ -12,7 +12,7 @@ export function CertificationsSection({ certifications }: CertificationsSectionP
   return (
     <section
       aria-labelledby="certifications-heading"
-      className="scroll-mt-20 bg-brand-dark/[0.035] py-16 md:py-20"
+      className="section-space scroll-mt-20 bg-brand-dark/[0.035]"
       id="certifications"
     >
       <Container>

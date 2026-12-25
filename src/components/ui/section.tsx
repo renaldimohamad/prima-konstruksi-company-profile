@@ -13,7 +13,7 @@ export function Section({ id, children, ariaLabelledBy, className = "" }: Sectio
     <section
       id={id}
       aria-labelledby={ariaLabelledBy}
-      className={"scroll-mt-20 py-16 md:py-24 " + className}
+      className={"section-space scroll-mt-20 " + className}
     >
       <Container>{children}</Container>
     </section>

@@ -1,4 +1,4 @@
-export interface ImageAsset {
+﻿export interface ImageAsset {
   src: string;
   alt: string;
   width: number;
@@ -42,6 +42,7 @@ export interface AboutContent {
 
 export interface Service {
   id: string;
+  visualVariant?: "standard" | "featured";
   title: string;
   description?: string;
   scope?: readonly string[];
@@ -99,6 +100,7 @@ export interface CommitmentContent {
 export interface Client {
   id: string;
   name: string;
+  demoLabel?: string;
   logo?: ImageAsset;
 }
 
@@ -134,3 +136,5 @@ export interface ContactInfo {
   address?: string;
   socialLinks: readonly SocialLink[];
 }
+
+

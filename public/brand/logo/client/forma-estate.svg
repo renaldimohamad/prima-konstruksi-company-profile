@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 120" fill="none">
+  <g transform="translate(10 12)">
+    <rect x="4" y="4" width="88" height="88" rx="17" fill="#F2F0E9"/>
+    <path d="M25 74V40l15-12 16 12v34H25Z" fill="#34414A"/>
+    <path d="M56 74V30l14-10 14 10v44H56Z" fill="#B28A4A"/>
+    <path d="M34 48h8v8h-8zM34 62h8v8h-8zM65 40h9v10h-9zM65 57h9v10h-9z" fill="#F2F0E9"/>
+    <path d="M20 77h70" stroke="#34414A" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <text x="116" y="61" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="800" letter-spacing="2" fill="#34414A">FORMA</text>
+  <text x="118" y="87" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="4.2" fill="#A17C43">ESTATE</text>
+</svg>

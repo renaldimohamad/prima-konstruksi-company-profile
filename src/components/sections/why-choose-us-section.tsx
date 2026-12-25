@@ -14,7 +14,7 @@ export function WhyChooseUsSection({ strengths }: WhyChooseUsSectionProps) {
   return (
     <section
       aria-labelledby="why-choose-us-heading"
-      className="scroll-mt-20 py-16 md:py-20"
+      className="section-space scroll-mt-20"
       id="why-choose-us"
     >
       <Container>
@@ -27,7 +27,7 @@ export function WhyChooseUsSection({ strengths }: WhyChooseUsSectionProps) {
         </div>
 
         {strengths.length > 0 ? (
-          <div className="mt-11 grid gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-11 grid gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
             {strengths.map((strength, index) => {
               const Icon = strengthIcons[index % strengthIcons.length];
 

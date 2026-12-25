@@ -15,7 +15,7 @@ export function AboutSection({ content }: AboutSectionProps) {
   return (
     <section
       aria-labelledby="about-heading"
-      className="scroll-mt-24 overflow-hidden py-16 md:py-24"
+      className="section-space scroll-mt-24 overflow-hidden"
       id="about"
     >
       <Container>
@@ -40,16 +40,16 @@ export function AboutSection({ content }: AboutSectionProps) {
               aria-hidden="true"
               className="absolute bottom-[-0.75rem] left-0 top-5 hidden w-3 bg-brand-orange sm:block"
             />
-            <div className="grid grid-cols-[1.1fr_0.74fr] items-end gap-3 sm:gap-4">
+            <div className="grid min-w-0 grid-cols-[minmax(0,1.1fr)_minmax(0,0.74fr)] items-end gap-3 sm:gap-4">
               {content.image ? (
                 <IllustrativeImage
-                  className="aspect-[4/3] w-full bg-brand-dark/10"
+                  className="aspect-[4/3] w-full min-w-0 bg-brand-dark/10"
                   image={content.image}
                   imageClassName="object-[center_45%]"
                 />
               ) : null}
               <IllustrativeImage
-                className="aspect-[4/5] w-full bg-brand-dark/10"
+                className="aspect-[4/5] w-full min-w-0 bg-brand-dark/10"
                 image={homepageVisuals.facility}
               />
             </div>

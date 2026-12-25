@@ -13,7 +13,7 @@ export function ClientsSection({ clients }: ClientsSectionProps) {
   return (
     <section
       aria-labelledby="clients-heading"
-      className="scroll-mt-20 py-16 md:py-20"
+      className="section-space scroll-mt-20"
       id="clients"
     >
       <Container>
