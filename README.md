@@ -1,36 +1,21 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# PT. Prima Konstruksi
 
-## Getting Started
+Phase 02 homepage structure for the PT. Prima Konstruksi company profile.
 
-First, run the development server:
+## Development
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- Install dependencies with npm install.
+- Start the local server with npm run dev.
+- Run ESLint with npm run lint.
+- Run TypeScript checks with npm run typecheck.
+- Build production output with npm run build.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Homepage content
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Each homepage section has its own component under src/components/sections. Shared layout and UI components remain under src/components/layout and src/components/ui.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Verified company content lives in src/content. Site, brand, and navigation configuration lives in src/config. Homepage sections use their corresponding content sources, and navigation links point to the homepage sections.
 
-## Learn More
+The homepage renders its src/content sources in every environment. The unused fixtures in src/content/preview.ts are not imported by the public homepage. Some company profile sections remain incomplete; illustrative photos are captioned and should not be treated as company project documentation. No contact form submission behavior or API is configured.
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The original company logo, approved photographs, and audit_assets inventory were not present at initialization. Add approved originals under public/brand/logo and public/images when supplied. Do not publish the preview fixtures as company facts.
