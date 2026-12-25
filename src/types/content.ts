@@ -37,13 +37,18 @@ export interface AboutContent {
   heading?: string;
   paragraphs: readonly string[];
   image?: ImageAsset;
+  demoLabel?: string;
 }
 
 export interface Service {
   id: string;
   title: string;
   description?: string;
+  scope?: readonly string[];
+  activities?: readonly string[];
+  benefits?: readonly string[];
   image?: ImageAsset;
+  demoLabel?: string;
 }
 
 export interface Facility {
@@ -57,11 +62,14 @@ export interface Strength {
   id: string;
   title: string;
   description?: string;
+  demoLabel?: string;
 }
 
 export interface Project {
   id: string;
   title: string;
+  category?: string;
+  status?: string;
   location?: string;
   year?: number;
   description?: string;
@@ -85,6 +93,7 @@ export interface CommitmentContent {
   summary?: string;
   items: readonly CommitmentItem[];
   metrics: readonly HseMetric[];
+  demoLabel?: string;
 }
 
 export interface Client {
@@ -99,14 +108,18 @@ export interface Certification {
   issuer?: string;
   description?: string;
   image?: ImageAsset;
+  demoLabel?: string;
 }
 
 export interface NewsItem {
   id: string;
+  slug: string;
   title: string;
   publishedAt?: string;
   summary?: string;
   image?: ImageAsset;
+  article?: readonly string[];
+  demoLabel?: string;
 }
 
 export interface SocialLink {

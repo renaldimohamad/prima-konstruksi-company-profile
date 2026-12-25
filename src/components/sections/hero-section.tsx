@@ -16,6 +16,7 @@ export function HeroSection({
   sectionIds,
 }: HeroSectionProps) {
   const title = content.heading || companyName;
+  const titleLines = title.split(/\r?\n/);
   const action = content.primaryAction;
   const showAction = Boolean(action && sectionIds.has(action.targetSectionId));
 
@@ -48,24 +49,32 @@ export function HeroSection({
       />
 
       <Container className="relative z-10 flex w-full items-center py-20 sm:py-24">
-        <div className="max-w-3xl" data-aos="fade-up">
+        <div className="min-w-0 w-full max-w-3xl" data-aos="fade-up">
           {content.eyebrow ? (
-            <p className="type-eyebrow mb-5 uppercase text-brand-white/75">
+            <p className="type-eyebrow mb-4 uppercase text-brand-white/75">
               {content.eyebrow}
             </p>
           ) : null}
           <h1
-            className="type-display max-w-[12ch] break-words uppercase"
+            className="type-display max-w-full break-normal uppercase"
             id="hero-heading">
-            {title}
+            {titleLines.map((line, index) => (
+              <span
+                className={
+                  titleLines.length > 1 ? "block whitespace-nowrap" : "block"
+                }
+                key={`${index}-${line}`}>
+                {line}
+              </span>
+            ))}
           </h1>
           {content.description ? (
-            <p className="type-body mt-6 max-w-xl text-brand-white/85">
+            <p className="type-body mt-5 w-[calc(100vw_-_2.5rem)] max-w-2xl text-brand-white/85">
               {content.description}
             </p>
           ) : null}
           {showAction && action ? (
-            <div className="mt-8">
+            <div className="mt-6">
               <Button href={"#" + action.targetSectionId}>
                 {action.label}
                 <ArrowRight aria-hidden="true" size={18} />

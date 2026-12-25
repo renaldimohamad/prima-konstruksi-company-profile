@@ -20,7 +20,7 @@ export function Navbar({ companyName, items }: NavbarProps) {
       <Container className="flex min-h-16 items-center justify-between gap-4">
         <Link
           className="flex min-w-0 shrink-0 items-center gap-0 text-brand-dark"
-          href="#home">
+          href="/#home">
           <Image
             alt=""
             className="h-9 w-12 object-contain"

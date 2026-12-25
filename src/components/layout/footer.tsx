@@ -17,14 +17,14 @@ export function Footer({ companyName, items, services, contact }: FooterProps) {
     <footer className="bg-brand-dark text-brand-white">
       <Container className={"grid grid-cols-2 gap-x-8 gap-y-9 py-12 sm:gap-x-12 lg:gap-10 lg:py-14 " + (services.length > 0 ? "lg:grid-cols-[1.2fr_1fr_1.2fr_1fr]" : "lg:grid-cols-[1.4fr_1fr_1.2fr]")}>
         <div className="col-span-2 lg:col-span-1" data-aos="fade-up">
-          <Link className="font-heading text-2xl font-bold uppercase tracking-wide" href="#home">
+          <Link className="font-heading text-2xl font-bold uppercase tracking-wide" href="/#home">
             {companyName}
           </Link>
           <span aria-hidden="true" className="mt-5 block h-1 w-12 bg-brand-orange" />
         </div>
 
         <div data-aos="fade-up">
-          <h2 className="type-subheading uppercase">Navigation</h2>
+          <h2 className="type-subheading uppercase">Navigasi</h2>
           <ul className="mt-4 grid grid-cols-2 gap-x-4 gap-y-2 lg:grid-cols-1">
             {items.map((item) => (
               <li key={item.id}>
@@ -38,11 +38,13 @@ export function Footer({ companyName, items, services, contact }: FooterProps) {
 
         {services.length > 0 ? (
           <div data-aos="fade-up">
-            <h2 className="type-subheading uppercase">Services</h2>
+            <h2 className="type-subheading uppercase">Layanan</h2>
             <ul className="mt-4 space-y-2">
               {services.map((service) => (
                 <li className="type-ui text-brand-white/70" key={service.id}>
-                  {service.title}
+                  <Link className="transition-colors hover:text-brand-white" href={`/services#${service.id}`}>
+                    {service.title}
+                  </Link>
                 </li>
               ))}
             </ul>
@@ -50,7 +52,7 @@ export function Footer({ companyName, items, services, contact }: FooterProps) {
         ) : null}
 
         <div className="col-span-2 lg:col-span-1" data-aos="fade-up">
-          <h2 className="type-subheading uppercase">Contact</h2>
+          <h2 className="type-subheading uppercase">Kontak</h2>
           <ul className="type-ui mt-4 space-y-2 text-brand-white/70">
             {contact.email ? (
               <li>

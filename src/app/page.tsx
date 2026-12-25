@@ -3,7 +3,6 @@ import { CertificationsSection } from "@/components/sections/certifications-sect
 import { ClientsSection } from "@/components/sections/clients-section";
 import { CommitmentSection } from "@/components/sections/commitment-section";
 import { ContactSection } from "@/components/sections/contact-section";
-import { FacilitiesSection } from "@/components/sections/facilities-section";
 import { HeroSection } from "@/components/sections/hero-section";
 import { NewsSection } from "@/components/sections/news-section";
 import { ProjectsSection } from "@/components/sections/projects-section";
@@ -18,7 +17,6 @@ import { certifications } from "@/content/certifications";
 import { clients } from "@/content/clients";
 import { commitmentContent } from "@/content/commitment";
 import { contactInfo } from "@/content/contact";
-import { facilities } from "@/content/facilities";
 import { heroContent } from "@/content/hero";
 import { newsItems } from "@/content/news";
 import { projects } from "@/content/projects";
@@ -28,7 +26,6 @@ import { strengths } from "@/content/why-choose-us";
 const renderedSectionIds = new Set([
   "home",
   "about",
-  "facilities",
   "services",
   "why-choose-us",
   "projects",
@@ -53,7 +50,6 @@ export default function Home() {
           sectionIds={renderedSectionIds}
         />
         <AboutSection content={aboutContent} />
-        <FacilitiesSection facilities={facilities} />
         <ServicesSection services={services} />
         <WhyChooseUsSection strengths={strengths} />
         <ProjectsSection projects={projects} />

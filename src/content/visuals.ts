@@ -1,13 +1,13 @@
 import type { ImageAsset } from "@/types/content";
 
-const stockCaption = "Illustrative image, not company documentation.";
+const stockCaption = "Ilustrasi demo, bukan dokumentasi perusahaan.";
 
 export const homepageVisuals = {
   hero: {
     src: "/images/hero/hero_img.jpg",
     alt: "Construction area with building structures and steel reinforcement; illustrative image.",
-    width: 2200,
-    height: 1300,
+    width: 1920,
+    height: 1088,
     sizes: "100vw",
     caption: stockCaption,
   },
@@ -41,6 +41,81 @@ export const homepageVisuals = {
     width: 1600,
     height: 1067,
     sizes: "(min-width: 1024px) 42vw, 100vw",
+    caption: stockCaption,
+  },
+} satisfies Record<string, ImageAsset>;
+
+export const demoVisuals = {
+  publicFacilities: {
+    src: "/images/hero/construction-site.jpg",
+    alt: "Ilustrasi konstruksi fasilitas dengan struktur gedung dan perancah.",
+    width: 2200,
+    height: 1300,
+    sizes: "(min-width: 1024px) 42vw, 100vw",
+    caption: stockCaption,
+  },
+  infrastructure: {
+    src: "/images/services/industrial-interior.jpg",
+    alt: "Ilustrasi interior bangunan industri dengan rangka atap baja.",
+    width: 1600,
+    height: 1064,
+    sizes: "(min-width: 1024px) 42vw, 100vw",
+    caption: stockCaption,
+  },
+  buildings: {
+    src: "/images/about/construction-worker.jpg",
+    alt: "Ilustrasi pekerja konstruksi pada rangka bangunan.",
+    width: 1600,
+    height: 1067,
+    sizes: "(min-width: 1024px) 42vw, 100vw",
+    caption: stockCaption,
+  },
+  projectPublicFacilities: {
+    src: "/images/news/news_img.jpg",
+    alt: "Ilustrasi gambar rencana konstruksi di depan rangka bangunan.",
+    width: 1200,
+    height: 630,
+    sizes: "(min-width: 1024px) 33vw, 100vw",
+    caption: stockCaption,
+  },
+  projectInfrastructure: {
+    src: "/images/about/industrial-warehouse.jpg",
+    alt: "Ilustrasi interior gudang dengan struktur baja.",
+    width: 2200,
+    height: 2980,
+    sizes: "(min-width: 1024px) 33vw, 100vw",
+    caption: stockCaption,
+  },
+  projectBuilding: {
+    src: "/images/hero/hero_img.jpg",
+    alt: "Ilustrasi struktur baja pada lokasi konstruksi.",
+    width: 1920,
+    height: 1088,
+    sizes: "(min-width: 1024px) 33vw, 100vw",
+    caption: stockCaption,
+  },
+  newsEngineering: {
+    src: "/images/about/about_img.jpg",
+    alt: "Ilustrasi tim engineering membahas gambar perencanaan.",
+    width: 2400,
+    height: 1792,
+    sizes: "(min-width: 640px) 42vw, 100vw",
+    caption: stockCaption,
+  },
+  newsSafety: {
+    src: "/images/hse/hse.jpg",
+    alt: "Ilustrasi pekerja menggunakan alat pelindung diri di area konstruksi.",
+    width: 1000,
+    height: 675,
+    sizes: "(min-width: 640px) 42vw, 100vw",
+    caption: stockCaption,
+  },
+  newsPublicFacilities: {
+    src: "/images/hse/site-safety-team.jpg",
+    alt: "Ilustrasi pekerja konstruksi di area pembangunan fasilitas.",
+    width: 1600,
+    height: 1067,
+    sizes: "(min-width: 640px) 42vw, 100vw",
     caption: stockCaption,
   },
 } satisfies Record<string, ImageAsset>;
