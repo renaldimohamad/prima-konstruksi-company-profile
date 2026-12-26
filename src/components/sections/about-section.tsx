@@ -1,4 +1,4 @@
-import { IllustrativeImage } from "@/components/ui/illustrative-image";
+﻿import { IllustrativeImage } from "@/components/ui/illustrative-image";
 import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { homepageMessages } from "@/content/homepage-messages";
@@ -20,7 +20,7 @@ export function AboutSection({ content }: AboutSectionProps) {
     >
       <Container>
         <div className="grid min-w-0 items-center gap-10 lg:grid-cols-[0.82fr_1.18fr] lg:gap-16">
-          <div data-aos="fade-up">
+          <div>
             <SectionHeading
               eyebrow="About us"
               id="about-heading"
@@ -28,14 +28,14 @@ export function AboutSection({ content }: AboutSectionProps) {
             />
             <div className="mt-6 space-y-4">
               {paragraphs.map((paragraph, index) => (
-                <p className="type-body max-w-xl text-brand-dark/70" key={index}>
+                <p className="type-body max-w-xl text-brand-dark/70" data-aos="fade" key={index}>
                   {paragraph}
                 </p>
               ))}
             </div>
           </div>
 
-          <div className="relative pl-0 sm:pl-5" data-aos="fade-left">
+          <div className="relative pl-0 sm:pl-5">
             <span
               aria-hidden="true"
               className="absolute bottom-[-0.75rem] left-0 top-5 hidden w-3 bg-brand-orange sm:block"
@@ -59,3 +59,4 @@ export function AboutSection({ content }: AboutSectionProps) {
     </section>
   );
 }
+

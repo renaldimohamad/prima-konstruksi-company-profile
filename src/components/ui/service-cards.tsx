@@ -33,8 +33,8 @@ const serviceCardTransition = "transform 340ms cubic-bezier(0.2, 0.8, 0.2, 1), o
 function ServiceCard({ service, index, Icon, interactive = true, className }: ServiceCardProps) {
   const featured = service.visualVariant === "featured";
   const tone = featured
-    ? "relative flex h-full flex-col overflow-hidden rounded-[1.5rem] border border-brand-dark bg-brand-dark p-5 text-brand-white shadow-[0_16px_34px_rgba(24,24,36,0.13)] sm:p-6 lg:-translate-y-2"
-    : "relative flex h-full flex-col overflow-hidden rounded-[1.5rem] border border-brand-dark/10 bg-brand-white p-5 text-brand-dark sm:p-6";
+    ? "relative flex h-full flex-col overflow-hidden rounded-[var(--radius-feature)] border border-brand-dark bg-brand-dark p-5 text-brand-white shadow-[0_16px_34px_rgba(24,24,36,0.13)] sm:p-6 lg:-translate-y-2"
+    : "relative flex h-full flex-col overflow-hidden rounded-[var(--radius-card)] border border-brand-dark/10 bg-brand-white p-5 text-brand-dark sm:p-6";
   const mutedTone = featured ? "text-brand-white/70" : "text-brand-dark/65";
 
   return (
@@ -64,8 +64,8 @@ function ServiceCard({ service, index, Icon, interactive = true, className }: Se
 
       <a
         className={featured
-          ? "type-ui mt-4 inline-flex min-h-10 items-center justify-center gap-2 bg-brand-orange px-4 py-2 font-bold text-brand-dark transition-[filter] hover:brightness-95"
-          : "type-ui mt-4 inline-flex min-h-10 items-center justify-center gap-2 border border-brand-dark/15 px-4 py-2 font-bold text-brand-dark transition-colors hover:border-brand-orange hover:text-brand-dark"
+          ? "type-ui mt-4 inline-flex min-h-10 items-center justify-center gap-2 rounded-[var(--radius-control)] bg-brand-orange px-4 py-2 font-bold text-brand-dark transition-[filter] hover:brightness-95"
+          : "type-ui mt-4 inline-flex min-h-10 items-center justify-center gap-2 rounded-[var(--radius-control)] border border-brand-dark/15 px-4 py-2 font-bold text-brand-dark transition-colors hover:border-brand-orange hover:text-brand-dark"
         }
         href="#contact"
         tabIndex={interactive ? undefined : -1}
@@ -238,18 +238,19 @@ export function ServiceCards({ services }: ServiceCardsProps) {
         {services.map((service, index) => {
           const Icon = serviceIcons[index % serviceIcons.length];
           return (
-            <ServiceCard
-              Icon={Icon}
-              index={index}
-              key={service.id}
-              service={service}
-            />
+            <div className="h-full" data-aos="fade-up" key={service.id}>
+              <ServiceCard
+                Icon={Icon}
+                index={index}
+                service={service}
+              />
+            </div>
           );
         })}
       </div>
 
       {activeService ? (
-        <div aria-label="Swipe left or right to rotate service cards" className="mx-auto max-w-[36rem] lg:hidden" role="region">
+        <div aria-label="Swipe left or right to rotate service cards" className="mx-auto max-w-[36rem] lg:hidden" data-aos="fade-up" role="region">
           <div className="grid w-full touch-pan-y [grid-template-areas:'service-stack']">
             {orderedServices.map((service, stackIndex) => {
               const Icon = serviceIcons[(originalIndexById.get(service.id) ?? stackIndex) % serviceIcons.length];
@@ -325,5 +326,9 @@ export function ServiceCards({ services }: ServiceCardsProps) {
     </>
   );
 }
+
+
+
+
 
 

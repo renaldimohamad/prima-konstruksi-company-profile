@@ -1,4 +1,4 @@
-import Image from "next/image";
+﻿import Image from "next/image";
 import { Container } from "@/components/ui/container";
 import { IllustrativeImage } from "@/components/ui/illustrative-image";
 import { SectionHeading } from "@/components/ui/section-heading";
@@ -19,11 +19,11 @@ export function FacilitiesSection({ facilities }: FacilitiesSectionProps) {
     >
       <Container>
         <div className="grid items-end gap-5 md:grid-cols-[0.8fr_1.2fr] md:gap-10">
-          <div data-aos="fade-up">
+          <div>
             <SectionHeading eyebrow="Facilities" id="facilities-heading" title="Facilities" />
           </div>
           {facilities.length === 0 ? (
-            <p className="type-body max-w-2xl text-brand-dark/65 md:justify-self-end" data-aos="fade-up">
+            <p className="type-body max-w-2xl text-brand-dark/65 md:justify-self-end" data-aos="fade">
               {homepageMessages.facilities}
             </p>
           ) : null}
@@ -52,7 +52,7 @@ export function FacilitiesSection({ facilities }: FacilitiesSectionProps) {
             ))}
           </ul>
         ) : (
-          <div className="mt-9" data-aos="fade-up">
+          <div className="mt-9">
             <IllustrativeImage
               className="aspect-[16/9] w-full sm:aspect-[5/3]"
               image={homepageVisuals.facility}
@@ -63,3 +63,5 @@ export function FacilitiesSection({ facilities }: FacilitiesSectionProps) {
     </section>
   );
 }
+
+

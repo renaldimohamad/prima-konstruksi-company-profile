@@ -1,4 +1,4 @@
-import { ArrowUpRight, Mail, MapPin, Phone } from "lucide-react";
+﻿import { ArrowUpRight, Mail, MapPin, Phone } from "lucide-react";
 import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { ContactForm } from "@/components/ui/contact-form";
@@ -30,7 +30,7 @@ export function ContactSection({ contact }: ContactSectionProps) {
     >
       <Container>
         <div className="grid items-start gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-12">
-          <div data-aos="fade-up">
+          <div>
             <SectionHeading
               description={!hasContact ? homepageMessages.contact : undefined}
               eyebrow="Get in touch"
@@ -41,7 +41,7 @@ export function ContactSection({ contact }: ContactSectionProps) {
             {hasContact ? (
               <ul className="mt-7 space-y-4">
                 {contact.email ? (
-                  <li className="flex min-w-0 items-start gap-3">
+                  <li className="flex min-w-0 items-start gap-3" data-aos="fade">
                     <Mail aria-hidden="true" className="mt-1 shrink-0 text-brand-orange" size={18} />
                     <a className="break-all transition-colors hover:text-brand-orange" href={`mailto:${contact.email}`}>
                       {contact.email}
@@ -49,7 +49,7 @@ export function ContactSection({ contact }: ContactSectionProps) {
                   </li>
                 ) : null}
                 {contact.phone && phoneHref ? (
-                  <li className="flex items-start gap-3">
+                  <li className="flex items-start gap-3" data-aos="fade">
                     <Phone aria-hidden="true" className="mt-1 shrink-0 text-brand-orange" size={18} />
                     <a className="transition-colors hover:text-brand-orange" href={`tel:${phoneHref}`}>
                       {contact.phone}
@@ -57,7 +57,7 @@ export function ContactSection({ contact }: ContactSectionProps) {
                   </li>
                 ) : null}
                 {contact.socialLinks.map((social) => (
-                  <li key={social.id}>
+                  <li data-aos="fade" key={social.id}>
                     <a className="transition-colors hover:text-brand-orange" href={social.href} rel="noreferrer" target="_blank">
                       {social.label}
                     </a>
@@ -67,20 +67,21 @@ export function ContactSection({ contact }: ContactSectionProps) {
             ) : null}
           </div>
 
-          <div data-aos="fade-up" data-aos-delay="80">
+          <div data-aos="fade-up">
             <ContactForm recipientEmail={contact.email} />
           </div>
         </div>
 
         {contact.address ? (
           <div className="mt-10 grid gap-6 border-t border-brand-dark/15 pt-7 lg:grid-cols-[0.72fr_1.28fr] lg:gap-10">
-            <div data-aos="fade-up">
-              <p className="type-eyebrow uppercase text-brand-dark/55">Office location</p>
-              <h3 className="type-subheading mt-2 uppercase">Visit our office</h3>
-              <p className="type-body mt-3 max-w-md text-brand-dark/70">{contact.address}</p>
+            <div>
+              <p className="type-eyebrow uppercase text-brand-dark/55" data-aos="fade">Office location</p>
+              <h3 className="type-subheading mt-2 uppercase" data-aos="fade-up">Visit our office</h3>
+              <p className="type-body mt-3 max-w-md text-brand-dark/70" data-aos="fade">{contact.address}</p>
               {directionsHref ? (
                 <a
                   className="type-ui mt-4 inline-flex min-h-11 items-center gap-2 font-bold uppercase tracking-[0.05em] text-brand-dark transition-colors hover:text-brand-orange"
+                  data-aos="fade-up"
                   href={directionsHref}
                   rel="noreferrer"
                   target="_blank"
@@ -92,7 +93,7 @@ export function ContactSection({ contact }: ContactSectionProps) {
             </div>
 
             {mapEmbedHref ? (
-              <div className="relative min-h-64 overflow-hidden border border-brand-dark/10 bg-brand-white" data-aos="fade-left">
+              <div className="relative min-h-64 w-full min-w-0 overflow-hidden rounded-[var(--radius-media)] border border-brand-dark/10 bg-brand-white" data-aos="fade">
                 <iframe
                   allowFullScreen
                   className="absolute inset-0 h-full w-full border-0 grayscale-[0.2]"
@@ -101,7 +102,7 @@ export function ContactSection({ contact }: ContactSectionProps) {
                   src={mapEmbedHref}
                   title={`Map showing ${contact.address}`}
                 />
-                <div aria-hidden="true" className="pointer-events-none absolute left-3 top-3 flex items-center gap-2 bg-brand-white/95 px-3 py-2 shadow-sm">
+                <div aria-hidden="true" className="pointer-events-none absolute left-3 top-3 flex items-center gap-2 rounded-[var(--radius-badge)] bg-brand-white/95 px-3 py-2 shadow-sm">
                   <MapPin className="text-brand-orange" size={16} />
                   <span className="type-ui font-semibold text-brand-dark">PT. Prima Konstruksi</span>
                 </div>
@@ -113,3 +114,9 @@ export function ContactSection({ contact }: ContactSectionProps) {
     </section>
   );
 }
+
+
+
+
+
+

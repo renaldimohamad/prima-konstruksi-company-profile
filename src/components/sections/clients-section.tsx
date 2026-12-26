@@ -1,4 +1,4 @@
-import Image from "next/image";
+﻿import Image from "next/image";
 import { Building2 } from "lucide-react";
 import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
@@ -18,11 +18,11 @@ export function ClientsSection({ clients }: ClientsSectionProps) {
     >
       <Container>
         <div className="grid items-end gap-5 border-b border-brand-dark/15 pb-7 md:grid-cols-[0.7fr_1.3fr] md:gap-10">
-          <div data-aos="fade-up">
+          <div>
             <SectionHeading eyebrow="Our clients" id="clients-heading" title="Clients and Partners" />
           </div>
           {clients.length === 0 ? (
-            <p className="type-body max-w-2xl text-brand-dark/65 md:justify-self-end" data-aos="fade-up">
+            <p className="type-body max-w-2xl text-brand-dark/65 md:justify-self-end" data-aos="fade">
               {homepageMessages.clients}
             </p>
           ) : null}
@@ -30,11 +30,10 @@ export function ClientsSection({ clients }: ClientsSectionProps) {
 
         {clients.length > 0 ? (
           <ul className="mt-7 grid grid-cols-2 border-l border-t border-brand-dark/15 sm:grid-cols-3 lg:grid-cols-4">
-            {clients.map((client, index) => (
+            {clients.map((client) => (
               <li
                 className="flex min-h-24 items-center justify-center border-b border-r border-brand-dark/15 px-4 py-5 sm:min-h-28"
-                data-aos="fade-up"
-                data-aos-delay={index % 4 * 70}
+                data-aos="fade"
                 key={client.id}
               >
                 {client.logo ? (
@@ -57,7 +56,7 @@ export function ClientsSection({ clients }: ClientsSectionProps) {
             ))}
           </ul>
         ) : (
-          <div aria-hidden="true" className="mt-7 flex items-center gap-3 text-brand-dark/35" data-aos="fade-up">
+          <div aria-hidden="true" className="mt-7 flex items-center gap-3 text-brand-dark/35" data-aos="fade">
             <Building2 size={19} strokeWidth={1.5} />
             <span className="h-px flex-1 bg-brand-dark/10" />
           </div>
@@ -66,3 +65,6 @@ export function ClientsSection({ clients }: ClientsSectionProps) {
     </section>
   );
 }
+
+
+

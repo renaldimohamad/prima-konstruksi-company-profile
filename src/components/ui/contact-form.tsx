@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useState, type FormEvent } from "react";
 
@@ -8,7 +8,7 @@ interface ContactFormProps {
 
 type FormStatus = "idle" | "pending" | "success" | "error";
 
-const fieldClassName = "mt-1 w-full border border-brand-dark/20 bg-brand-white px-3 py-2.5 text-sm text-brand-dark placeholder:text-brand-dark/40 focus-visible:border-brand-orange";
+const fieldClassName = "mt-1 w-full rounded-[var(--radius-control)] border border-brand-dark/20 bg-brand-white px-3 py-2.5 text-sm text-brand-dark placeholder:text-brand-dark/40 focus-visible:border-brand-orange";
 const labelClassName = "type-ui block font-semibold text-brand-dark";
 
 function RequiredMark() {
@@ -43,7 +43,7 @@ export function ContactForm({ recipientEmail }: ContactFormProps) {
     }
 
     const data = new FormData(form);
-    const subject = `${String(data.get("inquiryType"))} — ${String(data.get("fullName"))}`;
+    const subject = `${String(data.get("inquiryType"))} â€” ${String(data.get("fullName"))}`;
     const body = [
       `Name: ${String(data.get("fullName"))}`,
       `Company / organization: ${String(data.get("company") || "Not provided")}`,
@@ -56,7 +56,7 @@ export function ContactForm({ recipientEmail }: ContactFormProps) {
     const draftHref = `mailto:${recipientEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 
     setStatus("pending");
-    setMessage("Preparing your email draft…");
+    setMessage("Preparing your email draftâ€¦");
     window.setTimeout(() => {
       setStatus("success");
       setMessage("Your email app should open with a draft. Review it and send it there; the form itself does not deliver messages.");
@@ -73,7 +73,7 @@ export function ContactForm({ recipientEmail }: ContactFormProps) {
 
   return (
     <form
-      className="border border-brand-dark/15 bg-brand-white p-5 sm:p-6"
+      className="rounded-[var(--radius-card)] border border-brand-dark/15 bg-brand-white p-5 sm:p-6"
       noValidate
       onChange={resetFeedback}
       onSubmit={handleSubmit}
@@ -98,7 +98,7 @@ export function ContactForm({ recipientEmail }: ContactFormProps) {
         </div>
         <div>
           <label className={labelClassName} htmlFor="contact-phone">Phone number</label>
-          <input autoComplete="tel" className={fieldClassName} id="contact-phone" inputMode="tel" maxLength={40} name="phone" placeholder="+62 …" type="tel" />
+          <input autoComplete="tel" className={fieldClassName} id="contact-phone" inputMode="tel" maxLength={40} name="phone" placeholder="+62 â€¦" type="tel" />
         </div>
         <div className="sm:col-span-2">
           <label className={labelClassName} htmlFor="contact-inquiry">Subject / inquiry type<RequiredMark /></label>
@@ -117,11 +117,11 @@ export function ContactForm({ recipientEmail }: ContactFormProps) {
       </div>
 
       <button
-        className="mt-5 inline-flex min-h-12 w-full items-center justify-center bg-brand-orange px-5 py-3 font-bold text-brand-dark transition-[filter] hover:brightness-95 disabled:cursor-wait disabled:opacity-70 sm:w-auto"
+        className="mt-5 inline-flex min-h-12 w-full items-center justify-center rounded-[var(--radius-control)] bg-brand-orange px-5 py-3 font-bold text-brand-dark transition-[filter] hover:brightness-95 disabled:cursor-wait disabled:opacity-70 sm:w-auto"
         disabled={status === "pending"}
         type="submit"
       >
-        {status === "pending" ? "Preparing email…" : "Continue to email"}
+        {status === "pending" ? "Preparing emailâ€¦" : "Continue to email"}
       </button>
 
       {message ? (
@@ -132,3 +132,6 @@ export function ContactForm({ recipientEmail }: ContactFormProps) {
     </form>
   );
 }
+
+
+

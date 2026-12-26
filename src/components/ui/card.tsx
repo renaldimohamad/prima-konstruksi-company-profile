@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+﻿import type { ReactNode } from "react";
 
 interface CardProps {
   children: ReactNode;
@@ -7,8 +7,9 @@ interface CardProps {
 
 export function Card({ children, className = "" }: CardProps) {
   return (
-    <div className={"rounded-sm border border-brand-dark/15 bg-brand-white p-5 sm:p-6 " + className}>
+    <div className={"rounded-[var(--radius-card)] border border-brand-dark/15 bg-brand-white p-5 sm:p-6 " + className}>
       {children}
     </div>
   );
 }
+

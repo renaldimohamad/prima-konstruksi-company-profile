@@ -49,14 +49,15 @@ export function HeroSection({
       />
 
       <Container className="relative z-10 flex w-full items-center py-20 sm:py-24">
-        <div className="min-w-0 w-full max-w-3xl" data-aos="fade-up">
+        <div className="min-w-0 w-full max-w-3xl">
           {content.eyebrow ? (
-            <p className="type-eyebrow mb-4 uppercase text-brand-white/75">
+            <p className="type-eyebrow mb-4 uppercase text-brand-white/75" data-aos="fade">
               {content.eyebrow}
             </p>
           ) : null}
           <h1
             className="type-display max-w-full break-normal uppercase"
+            data-aos="fade-up"
             id="hero-heading">
             {titleLines.map((line, index) => (
               <span
@@ -69,12 +70,12 @@ export function HeroSection({
             ))}
           </h1>
           {content.description ? (
-            <p className="type-body mt-5 w-[calc(100vw_-_2.5rem)] max-w-2xl text-brand-white/85">
+            <p className="type-body mt-5 w-[calc(100vw_-_2.5rem)] max-w-2xl text-brand-white/85" data-aos="fade">
               {content.description}
             </p>
           ) : null}
           {showAction && action ? (
-            <div className="mt-6">
+            <div className="mt-6" data-aos="fade-up">
               <Button href={"#" + action.targetSectionId}>
                 {action.label}
                 <ArrowRight aria-hidden="true" size={18} />

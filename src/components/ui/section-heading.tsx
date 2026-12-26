@@ -18,17 +18,18 @@ export function SectionHeading({
 
   return (
     <div className="max-w-3xl">
-      <p className={"type-eyebrow uppercase " + mutedColor}>
+      <p className={"type-eyebrow uppercase " + mutedColor} data-aos="fade">
         {eyebrow}
       </p>
       <h2
         id={id}
         className={"type-section mt-3 " + textColor}
+        data-aos="fade-up"
       >
         {title}
       </h2>
       {description ? (
-        <p className={"type-body mt-4 max-w-2xl " + mutedColor}>
+        <p className={"type-body mt-4 max-w-2xl " + mutedColor} data-aos="fade">
           {description}
         </p>
       ) : null}

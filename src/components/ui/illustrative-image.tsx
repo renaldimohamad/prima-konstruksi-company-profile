@@ -1,4 +1,4 @@
-import Image from "next/image";
+﻿import Image from "next/image";
 import type { ImageAsset } from "@/types/content";
 
 interface IllustrativeImageProps {
@@ -15,7 +15,7 @@ export function IllustrativeImage({
   priority = false,
 }: IllustrativeImageProps) {
   return (
-    <figure className={"relative isolate overflow-hidden " + className}>
+    <figure className={"relative isolate overflow-hidden rounded-[var(--radius-media)] " + className} data-aos="fade">
       <Image
         alt={image.alt}
         className={"object-cover " + imageClassName}
@@ -25,10 +25,12 @@ export function IllustrativeImage({
         src={image.src}
       />
       {image.caption ? (
-        <figcaption className="type-ui absolute bottom-3 left-3 right-3 z-10 bg-brand-dark/85 px-3 py-2 font-semibold tracking-[0.04em] text-brand-white">
+        <figcaption className="type-ui absolute bottom-3 left-3 right-3 z-10 rounded-[var(--radius-badge)] bg-brand-dark/85 px-3 py-2 font-semibold tracking-[0.04em] text-brand-white">
           {image.caption}
         </figcaption>
       ) : null}
     </figure>
   );
 }
+
+

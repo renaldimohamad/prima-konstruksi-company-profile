@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useEffect, useRef, type ReactNode } from "react";
 import { usePathname } from "next/navigation";
@@ -14,14 +14,7 @@ export function AosProvider({ children }: Readonly<{ children: ReactNode }>) {
       return;
     }
 
-    AOS.init({
-      duration: 600,
-      easing: "ease-out-cubic",
-      once: true,
-      mirror: false,
-      offset: 80,
-      disable: () => window.matchMedia("(prefers-reduced-motion: reduce)").matches,
-    });
+    AOS.init();
 
     initialized.current = true;
     document.documentElement.classList.add("aos-ready");
@@ -29,3 +22,5 @@ export function AosProvider({ children }: Readonly<{ children: ReactNode }>) {
 
   return children;
 }
+
+

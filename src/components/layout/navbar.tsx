@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useState } from "react";
 import Image from "next/image";
@@ -76,7 +76,7 @@ export function Navbar({ companyName, items }: NavbarProps) {
           <Container className="flex flex-col py-2">
             {items.map((item) => (
               <Link
-                className="type-ui rounded-sm px-3 py-3 font-semibold text-brand-dark hover:bg-brand-dark/5"
+                className="type-ui rounded-[var(--radius-control)] px-3 py-3 font-semibold text-brand-dark hover:bg-brand-dark/5"
                 href={item.href}
                 key={item.id}
                 onClick={() => setIsOpen(false)}>
@@ -89,3 +89,4 @@ export function Navbar({ companyName, items }: NavbarProps) {
     </header>
   );
 }
+

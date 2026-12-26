@@ -1,4 +1,4 @@
-import { Container } from "@/components/ui/container";
+﻿import { Container } from "@/components/ui/container";
 import { ServiceCards } from "@/components/ui/service-cards";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { homepageMessages } from "@/content/homepage-messages";
@@ -18,17 +18,17 @@ export function ServicesSection({ services }: ServicesSectionProps) {
       id="services"
     >
       <Container>
-        <div data-aos="fade-up">
+        <div>
           <SectionHeading eyebrow="What we do" id="services-heading" title="Services" />
         </div>
 
         {services.length > 0 ? (
-          <div className="mt-8" data-aos="fade-up">
+          <div className="mt-8">
             <ServiceCards services={services} />
           </div>
         ) : (
           <div className="mt-8 grid items-center gap-8 lg:grid-cols-[0.72fr_1.28fr] lg:gap-12">
-            <p className="type-body max-w-xl text-brand-dark/70" data-aos="fade-up">
+            <p className="type-body max-w-xl text-brand-dark/70" data-aos="fade">
               {homepageMessages.services}
             </p>
             <IllustrativeImage
@@ -41,3 +41,5 @@ export function ServicesSection({ services }: ServicesSectionProps) {
     </section>
   );
 }
+
+
