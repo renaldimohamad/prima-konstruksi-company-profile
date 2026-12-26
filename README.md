@@ -10,6 +10,10 @@ Phase 02 homepage structure for the PT. Prima Konstruksi company profile.
 - Run TypeScript checks with npm run typecheck.
 - Build production output with npm run build.
 
+## Production metadata
+
+Set `NEXT_PUBLIC_SITE_URL` to the verified HTTPS production origin before deploying. Configure it only for the production environment; Vercel preview builds ignore it automatically. Without a production URL, the site omits canonical and social-image URLs, disallows crawling, and returns an empty sitemap so no localhost or preview address is published.
+
 ## Homepage content
 
 Each homepage section has its own component under src/components/sections. Shared layout and UI components remain under src/components/layout and src/components/ui.

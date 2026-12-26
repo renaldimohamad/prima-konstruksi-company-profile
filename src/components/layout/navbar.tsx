@@ -1,7 +1,7 @@
 ﻿"use client";
 
 import { useState } from "react";
-import Image from "next/image";
+import { CompanyBrand } from "@/components/ui/company-brand";
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
 import { Container } from "@/components/ui/container";
@@ -18,21 +18,7 @@ export function Navbar({ companyName, items }: NavbarProps) {
   return (
     <header className="sticky top-0 z-40 border-b border-brand-dark/10 bg-brand-white">
       <Container className="flex min-h-16 items-center justify-between gap-4">
-        <Link
-          className="flex min-w-0 shrink-0 items-center gap-0 text-brand-dark"
-          href="/#home">
-          <Image
-            alt=""
-            className="h-9 w-12 object-contain"
-            height={36}
-            priority
-            src="/brand/logo/logo.jpeg.png"
-            width={60}
-          />
-          <span className="truncate uppercase text-[14px] font-bold ">
-            {companyName}
-          </span>
-        </Link>
+        <CompanyBrand companyName={companyName} href="/#home" />
 
         <nav
           className="hidden items-center gap-3 xl:flex 2xl:gap-4"

@@ -10,7 +10,7 @@
 export interface CompanyProfile {
   name: string;
   legalName?: string;
-  description?: string;
+  description: string;
   establishedYear?: number;
 }
 

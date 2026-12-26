@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Container } from "@/components/ui/container";
+import { CompanyBrand } from "@/components/ui/company-brand";
 import { homepageMessages } from "@/content/homepage-messages";
 import type { ContactInfo, NavigationItem, Service } from "@/types/content";
 
@@ -23,11 +24,7 @@ export function Footer({ companyName, items, services, contact }: FooterProps) {
             : "lg:grid-cols-[1.4fr_1fr_1.2fr]")
         }>
         <div className="col-span-2 lg:col-span-1" data-aos="fade-up">
-          <Link
-            className="font-heading text-2xl font-bold uppercase tracking-wide"
-            href="/#home">
-            {companyName}
-          </Link>
+          <CompanyBrand companyName={companyName} href="/#home" variant="footer" />
           <span
             aria-hidden="true"
             className="mt-5 block h-1 w-12 bg-brand-orange"

@@ -1,9 +1,9 @@
 export const brandConfig = {
   colors: {
-    primary: "var(--color-primary)",
-    dark: "var(--color-dark)",
-    secondary: "var(--color-red)",
-    white: "var(--color-white)",
+    primary: "#fb7b16",
+    dark: "#181824",
+    secondary: "#f80008",
+    white: "#ffffff",
   },
   tokens: {
     primary: "--color-primary",
